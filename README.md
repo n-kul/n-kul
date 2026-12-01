@@ -71,7 +71,7 @@ Wireless telemetry and load-cell data acquisition for a static fire test.
 
 ## 📫 Contact
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
+- [LinkedIn](www.linkedin.com/in/nakul-niketan)
 - [Email](mailto:prestplanet@gmail.com)
 - [GitHub](https://github.com/n-kul)
 
